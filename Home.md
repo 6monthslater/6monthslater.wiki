@@ -11,7 +11,9 @@ This application will use both reviews submitted directly to the platform as wel
 # Members
 
 Ajay Ramachandran
+
 Eric Chen
+
 Guillaume Labasse
 
 # Objectives
@@ -23,5 +25,9 @@ Allow users to know which products and companies will continue to perform and be
 # Anticipated Risks
 
 # Legal and Social Issues
+
+Since this application relies on user reviews, ensuring reliability and communicating the ways in which this reliability is verified is important. We can help alleviate these problems by verifying purchases, and having ways to report reviews which seem off, but this will be something we have to keep in mind as the project progresses.
+
+Since we won't have a large enough user-base to have reviews on every product, we also want to use reviews already created on other websites for our own website. Scraping in some cases can be against the terms of service of the specific provider when the data is only accessible when logged in. We will make sure to only use publicly accessible data that is clearly attributed to avoid this issue.
 
 # Initial Plans For Release
