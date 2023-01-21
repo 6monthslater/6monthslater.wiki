@@ -32,6 +32,10 @@ The expected architecture will consist of
 
 # Anticipated Risks
 
+Obtaining high quality and clean data might be a challenge. This can be solved by limiting the scope of product types, and combining products as much as possible into categories to get as much data as possible in one place. We will evaluate this over time.
+
+Scraping while avoiding ratelimits will be another challenge. There are many ways to work around these though that we will be able to investigate over time, such as reducing unnecessary requests, and using proxies.
+
 # Legal and Social Issues
 
 Since this application relies on user reviews, ensuring reliability and communicating the ways in which this reliability is verified is important. We can help alleviate these problems by verifying purchases, and having ways to report reviews which seem off, but this will be something we have to keep in mind as the project progresses.
