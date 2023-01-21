@@ -22,6 +22,14 @@ Allow users to know which products and companies will continue to perform and be
 
 # Expected Architecture
 
+The expected architecture will consist of
+
+1. Next.js frontend application
+2. Typescript backend for handling the collected data, calculating statistics for the frontend, and facilitating user submissions
+3. MongoDB database for data storage
+4. Python scraping service that asynchronously fetches data for specific products on request or periodically
+5. RabbitMQ queuing service: Queue gets added to when a new product is searched, but data does not exist for it yet. Python scraping service completes the job asynchronously.
+
 # Anticipated Risks
 
 # Legal and Social Issues
