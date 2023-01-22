@@ -43,3 +43,5 @@ Since this application relies on user reviews, ensuring reliability and communic
 Since we won't have a large enough user-base to have reviews on every product, we also want to use reviews already created on other websites for our own website. Scraping in some cases can be against the terms of service of the specific provider when the data is only accessible when logged in. We will make sure to only use publicly accessible data that is clearly attributed to avoid this issue.
 
 # Initial Plans For Release
+
+The initial release will focus on collecting data through scraping and displaying the statistics extracted. Custom review submission and more advanced statstics will be developed later.
