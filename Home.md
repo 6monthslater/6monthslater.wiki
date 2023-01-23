@@ -25,12 +25,14 @@ Allow users to know which products and companies will continue to perform and be
 - Increased knowledge of product reliability
 - Aggregated reviews visible in one place
 - Quick access to information
+- Ability to contribute to the score by adding a review
 
 ## Key things to accomplish
 
 - Main webapp to view reliability scores
 - Camera plugin to scan product UPC barcodes
 - Browser extension to view information directly from store websites
+- Ability for customers to subscribe to and receive notifications reminding them to review a product after owning it for x number of months/years
 
 ## Criteria for Success
 
@@ -60,4 +62,4 @@ Since we won't have a large enough user-base to have reviews on every product, w
 
 # Initial Plans For Release
 
-The initial release will focus on collecting data through scraping and displaying the statistics extracted. Custom review submission and more advanced statistics will be developed later.
+Initially, the app will be available as a website. After the initial release, we will work on preparing the browser extensions for release on the Chrome Web Store and the Mozilla Firefox Add-ons store.
