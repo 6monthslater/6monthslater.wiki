@@ -4,11 +4,11 @@ A Long-term Product Reliability Review Platform
 
 # Outline
 
-6 Months Later a web application where various consumer goods are given reliability ratings over longer periods of time (6+ months). Most reviews written these days only cover the product at launch and not how it holds up several months (or years) later. 
+6 Months Later is a web application where various consumer goods are given reliability ratings over longer periods of time (6+ months). Most reviews written these days only cover the product at launch and not how it holds up several months (or years) later. 
 
-This application will use both reviews submitted directly to the platform as well as scraped, aggregated & analzyed reviews from other websites (such as Amazon) to come up with these scores. The goal is to provide consumers with information on how each product & manufacturer holds up over the long term for them to make better informed decisions when buying a product. An example of information we would aggregate is number of iPhone Home Buttons that fail after a year, or how long a specific hard drive lasts.
+This application will use both reviews submitted directly to the platform as well as scraped, aggregated & analyzed reviews from other websites (such as Amazon) to come up with these scores. The goal is to provide consumers with information on how each product & manufacturer holds up over the long term for them to make better informed decisions when buying a product. An example of information we would aggregate is number of iPhone Home Buttons that fail after a year, or how long a specific hard drive lasts.
 
-# Members
+# Team Members
 
 Ajay Ramachandran
 
@@ -18,14 +18,30 @@ Guillaume Labasse
 
 # Objectives
 
-Allow users to know which products and companies will continue to perform and be useful as long as they need.
+Allow users to know which products and companies will continue to perform and be useful over longer periods of time.
+
+## Benefits to Customer
+
+- Increased knowledge of product reliability
+- Aggregated reviews visible in one place
+- Quick access to information
+
+## Key things to accomplish
+
+- Main webapp to view reliability scores
+- Camera plugin to scan product UPC barcodes
+- Browser extension to view information directly from store websites
+
+## Criteria for Success
+
+- 100 products available on release
 
 # Expected Architecture
 
 The expected architecture will consist of
 
-1. TypeScript Next.js frontend application
-2. Typescript backend for handling the collected data, calculating statistics for the frontend, and facilitating user submissions
+1. TypeScript Next.js (React) frontend application
+2. Typescript Node.js backend for handling the collected data, calculating statistics for the frontend, and facilitating user submissions
 3. MongoDB database for data storage
 4. Python scraping service that asynchronously fetches data for specific products on request or periodically
 5. RabbitMQ queuing service: Queue gets added to when a new product is searched, but data does not exist for it yet. Python scraping service completes the job asynchronously.
@@ -34,7 +50,7 @@ The expected architecture will consist of
 
 Obtaining high quality and clean data might be a challenge. This can be solved by limiting the scope of product types, and combining products as much as possible into categories to get as much data as possible in one place. We will evaluate this over time.
 
-Scraping while avoiding ratelimits will be another challenge. There are many ways to work around these though that we will be able to investigate over time, such as reducing unnecessary requests, and using proxies.
+Scraping while avoiding rate limits will be another challenge. There are many ways to work around these though that we will be able to investigate over time, such as reducing unnecessary requests, and using proxies.
 
 # Legal and Social Issues
 
@@ -44,4 +60,4 @@ Since we won't have a large enough user-base to have reviews on every product, w
 
 # Initial Plans For Release
 
-The initial release will focus on collecting data through scraping and displaying the statistics extracted. Custom review submission and more advanced statstics will be developed later.
+The initial release will focus on collecting data through scraping and displaying the statistics extracted. Custom review submission and more advanced statistics will be developed later.
