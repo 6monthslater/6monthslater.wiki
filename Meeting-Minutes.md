@@ -11,6 +11,12 @@
 ## 2023-02-06
 
 - Discussed architecture diagram
+
+<p align="center">
+<img src="https://i.imgur.com/7F6O5PS.png" alt="Crude architecture diagram" align="center" width=500><br>
+<i>Rough sketch of agreed-upon elements of our architecture diagram from meeting</i>
+</p>
+
 - Split scraper into parser and analyzer
 - Discussed decisions on choosing a customer
 - Updated on our work so far and what we are working on next 
