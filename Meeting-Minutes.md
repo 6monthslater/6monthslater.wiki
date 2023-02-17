@@ -20,3 +20,8 @@
 - Split scraper into parser and analyzer
 - Discussed decisions on choosing a customer
 - Updated on our work so far and what we are working on next 
+
+
+## 2022-02-15
+
+- Finalized our customer and sent off their information
