@@ -25,3 +25,10 @@
 ## 2022-02-15
 
 - Finalized our customer and sent off their information
+
+## 2022-03-01
+- Discussed progress and future plans
+
+## 2022-03-07
+- Discussed progress and future plans
+- Discussed communication between backend and scraping service
