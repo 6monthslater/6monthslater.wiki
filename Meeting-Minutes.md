@@ -32,3 +32,7 @@
 ## 2022-03-07
 - Discussed progress and future plans
 - Discussed communication between backend and scraping service
+
+## 2022-03-15
+- Discussed progress and future plans
+- Discussed specifying rules for processing reviews vs making a custom trained model
