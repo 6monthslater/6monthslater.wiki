@@ -38,4 +38,5 @@
 - Discussed specifying rules for processing reviews vs making a custom trained model
 
 ## 2022-03-20
+- Discussed progress and future plans
 - Discussed NLP techniques for parsing timespans
