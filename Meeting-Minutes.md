@@ -22,21 +22,29 @@
 - Updated on our work so far and what we are working on next 
 
 
-## 2022-02-15
+## 2023-02-15
 
 - Finalized our customer and sent off their information
 
-## 2022-03-01
+## 2023-03-01
 - Discussed progress and future plans
 
-## 2022-03-07
+## 2023-03-07
 - Discussed progress and future plans
 - Discussed communication between backend and scraping service
 
-## 2022-03-15
+## 2023-03-15
 - Discussed progress and future plans
 - Discussed specifying rules for processing reviews vs making a custom trained model
 
-## 2022-03-20
+## 2023-03-20
 - Discussed progress and future plans
 - Discussed NLP techniques for parsing timespans
+
+***
+
+## 2023-09-06
+- Met and discussed our plans for the next two weeks
+  - Ajay will be working on getting the analyzer integrated into the system.
+  - Guy will be refining the analyzer, adding report weighting and helping Ajay integrate the analyzer into the system.
+  - Eric will work on connecting more elements of the UI to the backend, and redesigning it to be more easily digestible to the end users.
