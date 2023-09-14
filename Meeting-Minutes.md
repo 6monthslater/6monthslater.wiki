@@ -48,3 +48,6 @@
   - Ajay will be working on getting the analyzer integrated into the system.
   - Guy will be refining the analyzer, adding report weighting and helping Ajay integrate the analyzer into the system.
   - Eric will work on connecting more elements of the UI to the backend, and redesigning it to be more easily digestible to the end users.
+
+## 2023-09-12
+- Discussed presentation, and started a GitHub project to organize the tasks that we've done to be able to track them
