@@ -51,3 +51,7 @@
 
 ## 2023-09-12
 - Discussed presentation, and started a GitHub project to organize the tasks that we've done to be able to track them
+
+## 2023-09-19
+- Discussed progress, organized next things to work on
+- Discussed how to start setting up tests for the analyzer
