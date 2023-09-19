@@ -55,3 +55,4 @@
 ## 2023-09-19
 - Discussed progress, organized next things to work on
 - Discussed how to start setting up tests for the analyzer
+- Discussed on ways to generate good training data to improve the analyzer
