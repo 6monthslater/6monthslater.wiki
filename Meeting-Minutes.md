@@ -59,3 +59,4 @@
 
 ## 2023-09-26
 - Discussed progress and future plans
+- Discussed experiments in creating an alternative analyzer implementation using Llama, decided that the current analyzer method still seems like the best option moving forward
