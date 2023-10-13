@@ -65,3 +65,8 @@
 - Discussed progress and future plans
 - Discussed open pull requests and recent merges
 - Discussed some specific failure examples in our analyzer to work on
+
+
+## 2023-10-13
+- Planned out presentation, who is presenting what
+- Reviewed and merged outstanding PRs
