@@ -71,7 +71,7 @@
 - Planned out presentation, who is presenting what
 - Reviewed and merged outstanding PRs
 
-## 2023-10-07
+## 2023-11-07
 - Discussed progress since last meeting
 - Talked about new approach to generating testing data using LLaMa with human review to help our analyzer
 - Discussed changes to authentication implementation
