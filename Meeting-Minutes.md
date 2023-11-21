@@ -76,3 +76,8 @@
 - Talked about new approach to generating testing data using LLaMa with human review to help our analyzer
 - Discussed changes to authentication implementation
 - Discussed changes to analzyzer to fix issues with some clause lengths being inconsistent causing bad results
+
+## 2023-11-21
+- Discussed plans for finishing up and demo
+- Discussed authentication PR
+- Discussed deployment
